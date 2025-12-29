@@ -1,33 +1,35 @@
-// selectors
-const input = document.querySelector('#display');
-const numbers = document.querySelector('.numbers');
-const operators = document.querySelector('.operators')
+//DOM Selectors
+const display = document.getElementById('display');
+const clearButton = document.querySelector('.clear');
+const numButtons = document.querySelectorAll('.num');
+const opButtons = document.querySelectorAll('.op');
+const equalButton = document.querySelector('.equals');
 
-//Additions
-function addition(a, b){
-    return a + b;
-}
+//Global Variables
+let firstNum = "";
+let secondNum = "";
+let operator = "";
 
-//Subtraction
-function subtraction(a, b){
-    return a - b;
-}
+//Operate()
+function operate(a, b, op){}
 
-//Multiplication
-function multiplication(a, b){
-    return a * b;
-}
 
-//Division
-function division(a, b){
-    return a / b;
-}
+//Display
+function updateDisplay(){}
 
-//Calculator Operation
-// const number = ;
-// const operator = ;
-// const nextNumber = ;
+//Event Handlers for each buttons
+clearButton.forEach(button => {
+    button.addEventListener('click', () => {})
+})
 
-function operate(){
+numButtons.forEach(button => {
+    button.addEventListener('click', () => {})
+});
 
-}
+opButtons.forEach(button => {
+    button.addEventListener('click', () => {})
+})
+
+equalButton.addEventListener(button => {
+    button.addEventListener('click', () => {})
+})
