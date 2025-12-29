@@ -11,29 +11,29 @@
 <body>
 
     <div class="calculator">
-        <div class="display">
-            <input type="text" name="display" id="display">
-        </div>
-        <div class="numbers">
-            <button class="one">1</button>
-            <button class="two">2</button>
-            <button class="three">3</button>
-            <button class="four">4</button>
-            <button class="five">5</button>
-            <button class="six">6</button>
-            <button class="seven">7</button>
-            <button class="eight">8</button>
-            <button class="nine">9</button>
-            <button class="zero">0</button>
-        </div>
-        <div class="operators">
-            <button class="add">➕</button>
-            <button class="subtract">➖</button>
-            <button class="multiply">✖</button>
-            <button class="divide">➗</button>
+        <div class="display" id="display">0</div>
+
+        <div class="buttons">
+            <button class="clear">AC</button>
+            <button class="op" data-op="/">/</button>
+            <button class="op" data-op="*">*</button>
+
+            <button class="num" data-num="7">7</button>
+            <button class="num" data-num="7">8</button>
+            <button class="num" data-num="7">9</button>
+            <button class="op" data-op="-">-</button>
+
+            <button class="num" data-num="4">4</button>
+            <button class="num" data-num="7">5</button>
+            <button class="num" data-num="7">6</button>
+            <button class="op" data-op="+">+</button>
+
+            <button class="num" data-num="1">1</button>
+            <button class="num" data-num="2">2</button>
+            <button class="num" data-num="3">3</button>
+            <button class="op" data-op="=">=</button>
         </div>
     </div>
-
 
     <script src="script.js"></script>
 </body>
