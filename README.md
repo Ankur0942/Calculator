@@ -34,3 +34,5 @@
     - Display "error" when a number is divided by 0.
     - Make sure the calculator only runs when : 2 numbers and an operator, are there.
     - Pressing a digit should clear the result and start new calculation (instead of appending the digit to the existing result).
+
+## Click <a href="https://ankur0942.github.io/Calculator/">HERE<a> for live demo
