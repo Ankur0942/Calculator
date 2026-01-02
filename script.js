@@ -12,8 +12,8 @@ let operator = "";
 
 //Operate()
 function operate(a, b, op) {
-    a = Number(a);
-    b = Number(b);
+    a = Math.floor(a);
+    b = Math.floor(b);
 
     switch (op) {
         case "+":
@@ -28,36 +28,52 @@ function operate(a, b, op) {
     }
 }
 
-
 //Display
-function updateDisplay(e) {
-    display.textContent = e; //don't forget to handle += !
-}
+// function updateDisplay() {
+//     display.textContent = ""; 
+// }
 
 
 //Functions for EventListeners
 function numberSelection(e) {
-    let target = e.target;
-    if (firstNum === "" && secondNum === "" && operator) {
-        firstNum += target.dataset.num;
-        console.log(target.dataset.num);
+    let target = e.target.dataset.num;
+
+    let equalButtonClicked = function() {
+        firstNum != "";
+        secondNum != "";
+        operator != "";
+    };
+ 
+    if (firstNum === "" && secondNum === "" && operator ==="") {
+        firstNum += target;
+        console.log(target);
+
+        display.textContent = target;
     }
-    if ((operator !== "" && firstNum !== "") || (firstNum !== "")) {
-        secondNum += target.dataset.num;
-        console.log(target.dataset.num);
+    else if (operator !== "") {
+        secondNum += target;
+        console.log(target);
+
+        display.textContent += target;
+    }
+    else if (equalButtonClicked){
+        firstNum = "";
+        secondNum = "";
+        operator = "";
+
+        display.textContent = "";
     }
     // else { don't proceed }
-
 }
 
 function operatorSelection(e) {
-    let target = e.target;
-    if ((firstNum === result) || (firstNum !== "")) {
-        operator = target.dataset.op;
-        console.log(target.dataset.op);
-    }
-    // else { don't proceed }
+    let target = e.target.dataset.op;
+        operator = target;
+        console.log(target);
 
+        display.textContent += target;
+    
+    // else { don't proceed }
 }
 
 function calculate() {
@@ -68,13 +84,19 @@ function calculate() {
     secondNum = "";
     operator = "";
 
+    display.textContent = result;
+
 }
 
 
 //Event Listeners for each buttons
-// clearButton.forEach(button => {
-//     button.addEventListener('click', () => {})
-// })
+clearButton.addEventListener('click', () => {
+        firstNum = "";
+        secondNum = "";
+        operator = "";
+
+        display.textContent = "";
+    });
 
 numButtons.forEach(button => {
     button.addEventListener('click', numberSelection)
@@ -85,7 +107,3 @@ opButtons.forEach(button => {
 });
 
 equalButton.addEventListener('click', calculate);
-
-
-
-
